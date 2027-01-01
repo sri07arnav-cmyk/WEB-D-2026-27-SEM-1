@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: white;
+    margin: 0;
+    color: #1e293b;
+  }
+
+  .outer {
+    border: 1px solid #cbd5e1;
+    padding: 40px;
+    width: fit-content;
+    margin: 50px auto;
+    border-radius: 15px;
+    background: #f8fafc;
+    box-shadow: 0 5px 20px #00000012;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: 240px;
+    grid-template-rows: auto auto auto;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .card {
+    width: 200px;
+    padding: 30px 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    text-align: center;
+    background: white;
+    color: #1e293b;
+    box-shadow: 0 4px 12px #0000000d;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px #00000018;
+  }
+
+  .big {
+    width: 240px;
+    padding: 50px 20px;
+    border: 2px solid #2563eb;
+    background: #eff6ff;
+  }
+
+  .price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+  }
+
+  h2 {
+    font-size: 23px;
+    color: #1e3a8a;
+  }
+
+  p {
+    font-size: 16px;
+    color: #475569;
+  }
+</style>
+</head>
+<body>
+
+<div class="outer">
+  <div class="container">
+
+    <div class="card">
+      <h2>1. Basic</h2>
+      <p class="price">Rs 0</p>
+      <p>1 Project</p>
+    </div>
+
+    <div class="card big">
+      <h2>2. Pro</h2>
+      <p class="price">Rs 499</p>
+      <p>10 Projects</p>
+      <p>Email Support</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Team</h2>
+      <p class="price">Rs 999</p>
+      <p>Unlimited Projects</p>
+      <p>Email Support</p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
